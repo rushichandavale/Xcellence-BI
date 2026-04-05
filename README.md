@@ -75,4 +75,4 @@ Open [http://localhost:3000](http://localhost:3000)
 3. Add all env vars in Vercel dashboard
 4. Deploy
 
-**Live URL:** _https://your-app.vercel.app_
+**Live URL:** _xcellence-bi.vercel.app_
